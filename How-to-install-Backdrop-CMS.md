@@ -1,10 +1,10 @@
 # How to install Backdrop CMS
 
-If you're looking to install Backdrop from the command line, see our advanced instructions.
+If you're looking to install Backdrop from the command line, see our [advanced instructions](https://api.backdropcms.org/advanced-installation).
 
 ### 1) Download Backdrop and extract the files
 
-Backdrop can be downloaded from our home page or from the Github releases page.
+Backdrop can be downloaded from our home page or from the [home page](http://backdropcms.org/).
 
 Once downloaded, most computers can extract the files with a double-click. On nix systems you may need to use the unzip command.
 
