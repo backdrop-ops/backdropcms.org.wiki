@@ -1,3 +1,6 @@
+_We are using this WIKI page to collaborate on improvements for the following documentation. https://backdropcms.org/installation_
+
+
 # How to install Backdrop CMS
 
 If you're looking to install Backdrop from the command line, see our [advanced instructions](https://api.backdropcms.org/advanced-installation).
