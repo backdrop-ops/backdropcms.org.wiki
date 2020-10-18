@@ -43,6 +43,7 @@ Options include:
 * BackdropCMS.org database
 * Separate MySQL database
 * Solr database
+* Elasticsearch
 
 The current thinking is that we would just start storing this data in our existing BackdropCMS.org database. Mostly, because of simplicity and to reduce the need to have someone with special skills available to manage this. We are open to other options, but based upon currently available skills and resources, the current BackdropCMS.org database seems to make sense. 
 
@@ -62,4 +63,9 @@ No, we do not expect to make it possible for contrib projects to collect data us
 ### How does Wordpress do this?
 
 https://wordpress.org/about/stats/
+
+### Other examples
+
+* Joomla (https://github.com/backdrop/backdrop-issues/issues/285#issuecomment-401631830)
+* Joomla (https://github.com/backdrop/backdrop-issues/issues/285#issuecomment-401631925)
 
