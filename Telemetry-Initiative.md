@@ -102,7 +102,7 @@ No, we do not expect to make it possible for contrib projects to collect data us
 
 https://wordpress.org/about/stats/
 
-### Other examples
+### How does Joomla do this?
 
 * Joomla (https://github.com/backdrop/backdrop-issues/issues/285#issuecomment-401631830)
 * Joomla (https://github.com/backdrop/backdrop-issues/issues/285#issuecomment-401631925)
