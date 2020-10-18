@@ -1,4 +1,20 @@
-GOAL: To collect useful data so that we can make better-informed decisions about what should go into (or be removed from) backdrop core.
+## GOAL: 
+
+To collect useful data so that we can make better-informed decisions about what should go into (or be removed from) backdrop core.
+
+## STORY: 
+
+Every Backdrop CMS site would come with a telemetry module that is enabled by default on installation. Users would be informed that the purpose of the telemetry module is to send specific site data to BackdropCMS.org on a weekly basis and that they can prevent this transmission by disabling the telemetry module. The status page of every site would include information about whether or not the telemetry module is enabled and would link to a page on BackdropCMS.org with information about exactly what information is being shared and why.
+
+The Telemetry module would send information to BackdropCMS.org using JSON. BackdropCMS.org would receive the data and store it in an existing database on BackdropCMS.org.
+
+We would need to build another module for BackdropCMS.org to expose the data in a format that MIGHT [look like this](https://wordpress.org/about/stats/). 
+
+## Things to do:
+
+* [] Create a telemetry module for Backdrop CMS Core
+* [] Prepare BackdropCMS to accept this data
+* [] 
 
 ## FAQ:
 
