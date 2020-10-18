@@ -1,20 +1,24 @@
-## GOAL: 
+## Goal: 
 
 To collect useful data so that we can make better-informed decisions about what should go into (or be removed from) backdrop core.
 
-## STORY: 
+## Story (summary): 
 
 Every Backdrop CMS site would come with a telemetry module that is enabled by default on installation. Users would be informed that the purpose of the telemetry module is to send specific site data to BackdropCMS.org on a weekly basis and that they can prevent this transmission by disabling the telemetry module. The status page of every site would include information about whether or not the telemetry module is enabled and would link to a page on BackdropCMS.org with information about exactly what information is being shared and why.
 
-The Telemetry module would send information to BackdropCMS.org using JSON. BackdropCMS.org would receive the data and store it in an existing database on BackdropCMS.org.
+The Telemetry module would send information to BackdropCMS.org using JSON. BackdropCMS.org would receive the data and store it in an existing database on BackdropCMS.org. Initially, the MVP version the module would send data on the following: PHP Version, MySQL version, and Webserver information. 
 
 We would need to build another module for BackdropCMS.org to expose the data in a format that MIGHT [look like this](https://wordpress.org/about/stats/). 
+
+## Resources:
+
+* The [original TELEMETRY issue ](https://github.com/backdrop/backdrop-issues/issues/285) in the core issue queue.
+* [Google Doc](https://docs.google.com/document/d/1TqTMrHHDfCRawc6Av3JQg2-YKxtxwj8OV4clff2dbuo/edit#) from Backdrop LIVE (Oct 17th, 2020)
 
 ## Things to do:
 
 * [] Create a telemetry module for Backdrop CMS Core
 * [] Prepare BackdropCMS to accept this data
-* [] 
 
 ## FAQ:
 
@@ -52,6 +56,17 @@ We would need to build another module for BackdropCMS.org to expose the data in 
 * Contextual links module: #1409
 * Contact module: #3023
 
+### When will this data be collected/shared?
+
+The original idea was that data would be sent when checking for updates. However, current thinking seems to be moving in this directory. 
+
+* Checking for updates is no longer option. It is just something that we automatically do on every site. 
+* At the time a site is checking for updates, it also pass along telemetry data to BackdropCMS.org IF the telemetry module is enabled. Users would be able to prevent the sharing of data by disabling the telemetry module in core.
+
+### Are we collecting data all the time?
+
+We expect to send the data on a weekly basis.
+
 ### Where do we want to collect the data. 
 
 Options include:
@@ -67,10 +82,6 @@ The current thinking is that we would just start storing this data in our existi
 
 1. Being totally transparent about exactly what we are collecting and how it is being used.
 2. With opt in language similar to this: _Would you like to send anonymous data to backdropcms.org to help inform future product development?_
-
-### Are we collecting data all the time?
-
-We expect to update the data on a weekly basis.
 
 ### Can this be used for contrib as well
 
