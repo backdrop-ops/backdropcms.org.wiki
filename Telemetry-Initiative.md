@@ -22,7 +22,7 @@ We would need to build another module for BackdropCMS.org to expose the data in 
 ## Things to do:
 
 * [] Create a telemetry module for Backdrop CMS Core
-* [] Prepare BackdropCMS to accept this data
+* [] Prepare BackdropCMS to accept this data (See: [#285](https://github.com/backdrop/backdrop-issues/issues/285#issuecomment-532516609))
 
 ## FAQ:
 
@@ -64,7 +64,7 @@ We would need to build another module for BackdropCMS.org to expose the data in 
 
 The original idea was that data would be sent when checking for updates. However, current thinking seems to be moving in this directory. 
 
-* Checking for updates is no longer option. It is just something that we automatically do on every site. 
+* Checking for updates is no longer option [#3168](https://github.com/backdrop/backdrop-issues/issues/3168). It is just something that we automatically do on every site. 
 * At the time a site is checking for updates, it also pass along telemetry data to BackdropCMS.org IF the telemetry module is enabled. Users would be able to prevent the sharing of data by disabling the telemetry module in core.
 
 ### Are we collecting data all the time?
@@ -78,7 +78,7 @@ Options include:
 * BackdropCMS.org database
 * Separate MySQL database
 * Solr database
-* Elasticsearch
+* [Elasticsearch](https://github.com/backdrop/backdrop-issues/issues/285#issuecomment-507045327)
 
 The current thinking is that we would just start storing this data in our existing BackdropCMS.org database. Mostly, because of simplicity and to reduce the need to have someone with special skills available to manage this. We are open to other options, but based upon currently available skills and resources, the current BackdropCMS.org database seems to make sense. 
 
