@@ -6,7 +6,7 @@ To collect useful data so that we can make better-informed decisions about what 
 
 Every Backdrop CMS site would come with a telemetry module that is enabled by default on installation. Users would be informed that the purpose of the telemetry module is to send specific site data to BackdropCMS.org on a weekly basis and that they can prevent this transmission by disabling the telemetry module. The status page of every site would include information about whether or not the telemetry module is enabled and would link to a page on BackdropCMS.org with information about exactly what information is being shared and why.
 
-The Telemetry module would send information to BackdropCMS.org using JSON. BackdropCMS.org would receive the data and store it in an existing database on BackdropCMS.org. Initially, the MVP version the module would send data on the following: PHP Version, MySQL version, and Webserver information. 
+The Telemetry module would send information to BackdropCMS.org using JSON. BackdropCMS.org would receive the data and store it in an existing database on BackdropCMS.org. Initially, the MVP version the module would send data on the following: PHP Version, MySQL version, and Webserver information. Future versions of the module would include additional information (see below). 
 
 We would need to build another module for BackdropCMS.org to expose the data in a format that MIGHT [look like this](https://wordpress.org/about/stats/). 
 
@@ -82,6 +82,13 @@ The current thinking is that we would just start storing this data in our existi
 
 1. Being totally transparent about exactly what we are collecting and how it is being used.
 2. With opt in language similar to this: _Would you like to send anonymous data to backdropcms.org to help inform future product development?_
+
+### When and how would a user disable the telemetry module?
+
+At this time, I believe that there are two options for this. 
+
+1. That during the installation process users are offered an opportunity to disable telemetry (not install the module). Similar to how we currently provide users the option to disable checking for updates. 
+2. Another line of thinking is that for the purposes of making installation as quick and easy as possible, we NOT ask this question during installation, but after installation provide them with information about telemetry and how to disable it. 
 
 ### Can this be used for contrib as well
 
