@@ -49,15 +49,15 @@ We would need to build another module for BackdropCMS.org to expose the data in 
 * Server OS - needed for these
 * Multisite or not (needed for #3206)
 * Name of Install profile in use (needed for #3205)
-* Number of block displays vs page displays for views (needed for #2978)
-* Sticky admin bar setting (needed for #788)
-* User role names (needed for #1285)
-* Number of active themes (needed for #131)
+* Number of block displays vs page displays for views (needed for [#2978](https://github.com/backdrop/backdrop-issues/issues/2978))
+* Sticky admin bar setting (needed for [#788](https://github.com/backdrop/backdrop-issues/issues/788))
+* User role names (needed for [#1285](https://github.com/backdrop/backdrop-issues/issues/1285))
+* Number of active themes (needed for [#131](https://github.com/backdrop/backdrop-issues/issues/131))
 * Site size metrics (number of user accounts, number of nodes, number of managed files etc.)
 * Whether the site was a previous D6/7 upgrade
 * enabled modules & sub-modules (not just packages) d.o issue 1 | d.o issue2 | d.o issue 3 Needed for the following:
-* Contextual links module: #1409
-* Contact module: #3023
+* Contextual links module: [#1409](https://github.com/backdrop/backdrop-issues/issues/1409)
+* Contact module: [#3023](https://github.com/backdrop/backdrop-issues/issues/3023)
 * [Are users able to login to the site?](https://github.com/backdrop/backdrop-issues/issues/285#issuecomment-230028099)
 
 ### When will this data be collected/shared?
