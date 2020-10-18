@@ -59,3 +59,7 @@ We expect to update the data on a weekly basis.
 
 No, we do not expect to make it possible for contrib projects to collect data using this process. At least, not initially. This is something that can be considered in the future. 
 
+### How does Wordpress do this?
+
+https://wordpress.org/about/stats/
+
