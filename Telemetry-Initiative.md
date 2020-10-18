@@ -6,7 +6,11 @@ To collect useful data so that we can make better-informed decisions about what 
 
 Every Backdrop CMS site would come with a telemetry module that is enabled by default on installation. Users would be informed that the purpose of the telemetry module is to send specific site data to BackdropCMS.org on a weekly basis and that they can prevent this transmission by disabling the telemetry module. The status page of every site would include information about whether or not the telemetry module is enabled and would link to a page on BackdropCMS.org with information about exactly what information is being shared and why.
 
-The Telemetry module would send information to BackdropCMS.org using JSON. BackdropCMS.org would receive the data and store it in an existing database on BackdropCMS.org. Initially, the MVP version the module would send data on the following: PHP Version, MySQL version, and Webserver information. Future versions of the module would include additional information (see below). 
+The Telemetry module would send information to BackdropCMS.org using JSON. BackdropCMS.org would receive the data and store it short term in an existing database on BackdropCMS.org. We would NOT store data long term, rather use the data to update cumulative statistics. In other words, we would not keep all of the data for each site, rather use the data to update the totals for each question and then delete the data. (Is it possible that we MIGHT keep the data for each site for a short time, but that is undecided. It seems unlikely that we would store all the weekly data from each site for the long term). Somewhere on their site each user would have the ability to uncheck a box that says something to the effect of "Would you like to send anonymous data to backdropcms.org to help inform future product development?" Unchecking this box would effectively disable the telemetry module.
+
+To the extent that data is stored in the database at all, it would be anonymous. At most linked to a unique hash, but never with specific site information that could be used to identify the source of the data. 
+
+Initially, the MVP version the module would send data on the following: PHP Version, MySQL version, and Webserver information. Future versions of the module would include additional information (see below). 
 
 We would need to build another module for BackdropCMS.org to expose the data in a format that MIGHT [look like this](https://wordpress.org/about/stats/). 
 
@@ -40,8 +44,7 @@ We would need to build another module for BackdropCMS.org to expose the data in 
 * which color module color palettes in use?
 * how many roles are in use (and their names?)
 * how many sites are using revisions?
-* which permissions are added to editor role 
-* (problematic - need to think about implications of it)
+* which permissions are added to editor role (problematic - need to think about implications of it)
 * PHP version (needed for #3490 and #719)
 * Server OS - needed for these
 * Multisite or not (needed for #3206)
@@ -55,6 +58,7 @@ We would need to build another module for BackdropCMS.org to expose the data in 
 * enabled modules & sub-modules (not just packages) d.o issue 1 | d.o issue2 | d.o issue 3 Needed for the following:
 * Contextual links module: #1409
 * Contact module: #3023
+* [Are users able to login to the site?](https://github.com/backdrop/backdrop-issues/issues/285#issuecomment-230028099)
 
 ### When will this data be collected/shared?
 
@@ -102,4 +106,5 @@ https://wordpress.org/about/stats/
 
 * Joomla (https://github.com/backdrop/backdrop-issues/issues/285#issuecomment-401631830)
 * Joomla (https://github.com/backdrop/backdrop-issues/issues/285#issuecomment-401631925)
+* Joomla (https://github.com/backdrop/backdrop-issues/issues/285#issuecomment-382986985)
 
