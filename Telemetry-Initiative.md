@@ -96,7 +96,10 @@ At this time, I believe that there are two options for this.
 
 ### Can this be used for contrib as well
 
-No, we do not expect to make it possible for contrib projects to collect data using this process. At least, not initially. This is something that can be considered in the future. 
+There has been some discussion about how to make this feature available for use by contrib modules. Initially, we would probably prefer to limit collection of data to core modules. However, there are ideas/discussions about using it for contrib as well. 
+
+* https://github.com/backdrop/backdrop-issues/issues/285#issuecomment-711465712
+* https://github.com/backdrop/backdrop-issues/issues/285#issuecomment-711498076 
 
 ### How does Wordpress do this?
 
