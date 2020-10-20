@@ -21,8 +21,8 @@ We would need to build another module for BackdropCMS.org to expose the data in 
 
 ## Things to do:
 
-* [] Create a telemetry module for Backdrop CMS Core
-* [] Prepare BackdropCMS to accept this data (See: [#285](https://github.com/backdrop/backdrop-issues/issues/285#issuecomment-532516609))
+* [] Create a telemetry module for Backdrop CMS Core - See[PR #3379](https://github.com/backdrop/backdrop/pull/3379)
+* [] Prepare BackdropCMS to accept this data (See: [#285](https://github.com/backdrop/backdrop-issues/issues/285#issuecomment-532516609)) - This has been started with a PR for the Project Module - [PR #50](https://github.com/backdrop-contrib/project/pull/50)
 
 ## FAQ:
 
