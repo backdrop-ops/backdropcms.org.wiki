@@ -98,8 +98,8 @@ At this time, I believe that there are two options for this.
 
 There has been some discussion about how to make this feature available for use by contrib modules. Initially, we would probably prefer to limit collection of data to core modules. However, there are ideas/discussions about using it for contrib as well. 
 
-* https://github.com/backdrop/backdrop-issues/issues/285#issuecomment-711465712
-* https://github.com/backdrop/backdrop-issues/issues/285#issuecomment-711498076 
+* hook_telemetry_data - https://github.com/backdrop/backdrop-issues/issues/285#issuecomment-711465712
+* Allowlist for contrib modules - https://github.com/backdrop/backdrop-issues/issues/285#issuecomment-711498076
 
 ### How does Wordpress do this?
 
