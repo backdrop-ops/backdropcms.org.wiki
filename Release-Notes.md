@@ -23,7 +23,15 @@ No changes have been made to the .htaccess, robots.txt or default settings.php f
 * [#4513](/backdrop/backdrop-issues/issues/4513): Broken views_handler_relationship_translation.inc because of table column name
 * [#4383](/backdrop/backdrop-issues/issues/4383): Why do the Default and Admin Default layouts have different paths?
 * [#4351](/backdrop/backdrop-issues/issues/4351): Use Tugboat.qa for PR sandboxes
-* [#4719](/backdrop/backdrop-issues/issues/4719): 
-* [#4719](/backdrop/backdrop-issues/issues/4719): 
-* [#4719](/backdrop/backdrop-issues/issues/4719): 
-* [#4719](/backdrop/backdrop-issues/issues/4719): 
+* [#4286](/backdrop/backdrop-issues/issues/4286): Remove 'Spock' from Backdrop.
+* [#4238](/backdrop/backdrop-issues/issues/4238): MySQL 8 support
+* [#4149](/backdrop/backdrop-issues/issues/4149): Remove duplication in `install.sh
+* [#4111](/backdrop/backdrop-issues/issues/4111): PHP warning: Headers already sent on PHP 7.2.+
+* [#3930](/backdrop/backdrop-issues/issues/3930): Seven: Fieldset labels overflow container when collapsed
+* [#3806](/backdrop/backdrop-issues/issues/3806): Fix inline docs in `user_cancel_user_action()
+* [#3484](/backdrop/backdrop-issues/issues/3484): Recoverable fatal error: Argument 1 passed to file_usage_add() must be an instance of File, boolean given
+* [#3314](/backdrop/backdrop-issues/issues/3314): [SEO] Bulgarian Transliteration Improvement - bg.php
+* [#2637](/backdrop/backdrop-issues/issues/2637): Transliteration doesn't respect site default language
+* [#1849](/backdrop/backdrop-issues/issues/1849): [UX] Admin bar: empty `class=""` attribute left behind when the `active-search-item` class is removed.
+* [#1695](/backdrop/backdrop-issues/issues/1695): [UX] Reorder the filter widgets of the manage content view to be consistent with the columns.
+* [#1604](/backdrop/backdrop-issues/issues/1604): Update core/includes/transliteration/bg.php to follow the up-to-date transliteration standards for Bulgarian
