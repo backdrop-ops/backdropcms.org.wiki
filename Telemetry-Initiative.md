@@ -18,6 +18,7 @@ We would need to build another module for BackdropCMS.org to expose the data in 
 
 * The [original TELEMETRY issue ](https://github.com/backdrop/backdrop-issues/issues/285) in the core issue queue.
 * [Google Doc](https://docs.google.com/document/d/1TqTMrHHDfCRawc6Av3JQg2-YKxtxwj8OV4clff2dbuo/edit#) from Backdrop LIVE (Oct 17th, 2020)
+* https://stats.civicrm.org/?tab=technology
 
 ## Things to do:
 
