@@ -75,10 +75,10 @@ GOALS: Answer some key questions about how we'd like to use CiviCRM for the Back
 
 ## What would we like to start doing in CiviCRM that we already do elsewhere, and in what order of priority?
     
-#1 - Donations - collecting them, tracking who
-#2 - Mailings
-#3 - Community member info, interests, how they want to be involved
-#4 - Event registration
+1. Donations - collecting them, tracking who
+2. Mailings
+3. Community member info, interests, how they want to be involved
+4. Event registration
 
 
 ## Mailings right now:
