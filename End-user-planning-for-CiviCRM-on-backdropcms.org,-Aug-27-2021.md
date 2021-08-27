@@ -4,7 +4,7 @@ TECH SIDE:
     
 * Confusion about whether the PR was ready to go live or needed to be tested first; Justin was wondering about a beta or dev site or server; went to a more general workflow question. Answer to the question was probably "yes" but unsure what's happening. Can you start on production first?
 * For putting it into production, only care whether it breaks anything else
-* JACK TODO: ask Morgan about whether we've got a test site, that we know that it will not break something else when Civi goes live on production. Get logins so folks can kick the Backdrop tires
+* JACK DONE: ask Morgan about whether we've got a test site, that we know that it will not break something else when Civi goes live on production. Get logins so folks can kick the Backdrop tires
 * Justin could probably take over more of the technical end of things; we don't know things like what Civi add-ons we need to use, what needs to connect. Laryn, Herb, other folks can take that over. Could start with a general call, see if people have experience. Maybe Eric? Tim also gradually learning.
 * Probably move forward now with Justin just to get the Civi instance launched on backdropcms.org
 * Ultimately do want to have a dev environment that's accessible to Backdrop community. It's the larger question of BackdropCMS.org test site
@@ -25,7 +25,7 @@ TO DO FROM LAST MEETING;
 
     DONE: Set up a policy decisions meeting
 
-    JACK TODO: Show and tell of an existing Civi setup, to see what it can do (possibly in same meeting as above) (SCHEDULE THIS!)
+    JACK DONE: Show and tell of an existing Civi setup, to see what it can do (possibly in same meeting as above) (SCHEDULE THIS!)
 
 
 OUTREACH MEETING
