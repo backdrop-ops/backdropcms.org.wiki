@@ -56,4 +56,4 @@ OUTREACH MEETING
 
 * Many of these questions need to be answered for backdropcms.org more generally. We might try to start small, answer these questions for Civi, then move out from there.
 
-Jack TODO: Schedule next end-user meeting in September - finish  policy conversation (what data do we or do we not collect in our Civi) and a show-and-tell of existing Civi installations to see what's possible.
+Jack DONE: Schedule next end-user meeting in September - finish  policy conversation (what data do we or do we not collect in our Civi) and a show-and-tell of existing Civi installations to see what's possible.
