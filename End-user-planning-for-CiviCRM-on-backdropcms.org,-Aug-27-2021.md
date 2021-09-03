@@ -28,9 +28,9 @@ OUTREACH MEETING
 * Have a focus/agenda item in an upcoming Outreach meeting, September 16
 * TIM TODO: get that on the agenda, will tweet it out, mention in Zulip
 
-POLICY DECISIONS WE NEED TO MAKE:
+# POLICY DECISIONS WE NEED TO MAKE:
 
-**Who is using our CiviCRM? Who can access what?**
+## Who is using our CiviCRM? Who can access what?
 
 * We can create a role within the Backdrop community for access to Civi; can create a group and give access.
 * Civi will mostly use Backdrop roles and permissions, could also use Civi ACLs
@@ -41,7 +41,7 @@ POLICY DECISIONS WE NEED TO MAKE:
 * Committee = defined group of people who meet on a regular basis; not just anyone showing up. Feels like it could be problematic in an open source community, the word "committee" specifically?
 * Non-open meetings? Separately scheduling smaller committee meetings?
 
-**Who is changing things in Civi? Making decisions about those changes? Keeping track of what we're doing so we're not working at cross-purposes?**
+## Who is changing things in Civi? Making decisions about those changes? Keeping track of what we're doing so we're not working at cross-purposes?
 
 * This is about who is changing how Civi is administered. 
 * Preference: only one person responsible for making the big changes, someone who is charged with having big picture understanding of the whole thing. As we grow -- one person overloaded, too much to deal -- can transfer that info and responsibility to others.
@@ -52,7 +52,7 @@ POLICY DECISIONS WE NEED TO MAKE:
 * Compare that to what we're currently doing for BackdropCMS.org -- we're more in a person than a process configuration. In theory you submit a pull request...but end result is a person-focused approach, Jen primarily implements PRs. Therefore no one else pays attention to the process. How will we shift from that for this process-focused approach?
 * TODO: when CMC forms, develop process for reviewing, approving and implementing CiviCRM configuration changes
 
-*What is okay to collect in CiviCRM? How do we decide that it's okay?*
+## What is okay to collect in CiviCRM? How do we decide that it's okay?
 
 * Many of these questions need to be answered for backdropcms.org more generally. We might try to start small, answer these questions for Civi, then move out from there.
 
