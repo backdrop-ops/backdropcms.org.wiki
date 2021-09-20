@@ -26,7 +26,7 @@ TO DOs FROM LAST MEETING;
 OUTREACH MEETING
 
 * Have a focus/agenda item in an upcoming Outreach meeting, September 16
-* TIM TODO: get that on the agenda, will tweet it out, mention in Zulip
+* TIM DONE: get that on the agenda, will tweet it out, mention in Zulip
 
 # POLICY DECISIONS WE NEED TO MAKE:
 
