@@ -71,9 +71,9 @@ NEXT STEPS:
 * Tim: Luke is also interested! More as an end user
 * Jack: Let's loop him in for the end user convos!
 
-JACK TODO: get notes into a gist/doc on github, link to notes from the issue
+JACK DONE: get notes into a gist/doc on github, link to notes from the issue
 
-JACK TODO: start new issues for the tech and end-user convos discussed above
+JACK DONE: start new issues for the tech and end-user convos discussed above
 
 
 
