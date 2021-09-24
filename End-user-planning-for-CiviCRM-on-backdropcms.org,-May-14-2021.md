@@ -51,7 +51,7 @@ GOALS: Answer some key questions about how we'd like to use CiviCRM for the Back
   * Donations outside of events
     * Donations: currently done through PayPal, would like to get it set up with SFC account, might make that more complicated. If we have one form that's set up and used forever rather than a different form for every site, want to make it easy long term without getting more help from the SFC.
     * Currently just have a Paypal button on the website, all the info goes to the SFC, we don't even know if they made a donation unless SFC tells us. Need to get in the middle of that process somehow, know who donated, how much, why
-    * First event: did Eventbrite. Second event: did our Paypal account. We are not supposed to be collecting any money independently from the SFC. There are issues about that! In a perfect world, everything we collect should be sent directly to them. A bit of a mess. TODO: start talking to Pono at SFC ASAP about Civi donations going into SFC PayPal via API. Pono is in Zulip and in meetings too.
+    * First event: did Eventbrite. Second event: did our Paypal account. We are not supposed to be collecting any money independently from the SFC. There are issues about that! In a perfect world, everything we collect should be sent directly to them. A bit of a mess. DONE: start talking to Pono at SFC ASAP about Civi donations going into SFC PayPal via API. Pono is in Zulip and in meetings too.
 
 
 ## User stories:
@@ -108,7 +108,7 @@ Many of these questions need to be answered for backdropcms.org more generally. 
 
 ## NEXT STEPS:
 
-* TODO: Share these notes with tech team, figure out implementation steps
-* TODO: Put this on an Outreach meeting agenda
-* TODO: Set up a policy decisions meeting
+* DONE: Share these notes with tech team, figure out implementation steps
+* DONE: Put this on an Outreach meeting agenda
+* DONE: Set up a policy decisions meeting
 * TODO: Show and tell of an existing Civi setup, to see what it can do (possibly in same meeting as above)
