@@ -32,7 +32,7 @@ Present: Jack, Robert, Jen, Tim, Luke, Eric, Justin, Laryn
 * Civi is setup so that most config is done by clicking on live site, versus moving config files.
 * Open question: how do we sanitize Backdrop data when we create a sanitized db?
 * Also an open question: how to sanitize the Civi db when we generate data? That's a big open issue (and potentially complex). Eric may have a tool to make available for sanitization.
-* #828 : come up with a sanitization plan for Civi db.
+* [#828](https://github.com/backdrop-ops/backdropcms.org/issues/828) : come up with a sanitization plan for Civi db.
 * LKB: there a GDPR extension for anonymization that we might be able to use to anonymize the Civi db.
 * JC: an alternative strategy is to not sanitize and distribute the Civi db and just disable Civi for when they're working on borg on their local.
 * JA: Note, though, that some people will be doing development for Civi on borg, so there will be some people who need to work with active CiviCRM.
