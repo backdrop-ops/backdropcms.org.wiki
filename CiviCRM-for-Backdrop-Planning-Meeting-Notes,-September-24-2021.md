@@ -32,7 +32,7 @@ Present: Jack, Robert, Jen, Tim, Luke, Eric, Justin, Laryn
 * Civi is setup so that most config is done by clicking on live site, versus moving config files.
 * Open question: how do we sanitize Backdrop data when we create a sanitized db?
 * Also an open question: how to sanitize the Civi db when we generate data? That's a big open issue (and potentially complex). Eric may have a tool to make available for sanitization.
-* TODO: come up with a sanitization plan for Civi db.
+* #828 : come up with a sanitization plan for Civi db.
 * LKB: there a GDPR extension for anonymization that we might be able to use to anonymize the Civi db.
 * JC: an alternative strategy is to not sanitize and distribute the Civi db and just disable Civi for when they're working on borg on their local.
 * JA: Note, though, that some people will be doing development for Civi on borg, so there will be some people who need to work with active CiviCRM.
@@ -42,7 +42,7 @@ Present: Jack, Robert, Jen, Tim, Luke, Eric, Justin, Laryn
 * JA: as soon as we get a Civi installation running on a Backdrop-owned site, we can start using our own development workflow (Github PRs) to develop it.
 * JA: let's finish "kicking the tires" on the https://backdropcms.palantetech.coop site.
 * JC: use the new backdrop beta server as a test of the deploy to production. Run the installer there (and document anything special that needs to happen in conjuncion, like changing mysql permissions, etc). Then repeat the proces on the live server.
-* TODO: Close scattered Civi Github issues to put them all in the project https://github.com/backdrop-ops/backdropcms.org/projects/3. JA will take this on.
+* JACK DONE: Close scattered Civi Github issues to put them all in the project https://github.com/backdrop-ops/backdropcms.org/projects/3. JA will take this on.
 * An issue is that eventually we'll want to move user data from Backdrop fields into the CiviCRM contact records. This can be done before it's ever exposed to the users (which is done by creating a Profile in Civi to expose the data on the user page). So either some custom code to move the data (Eric says it's pretty simple), or (possibly, per JA) doing a CSV import of the data into CiviCRM.
 
 
