@@ -4,7 +4,7 @@ Here's a list of possible content to add to Backdrop's newsletter. This list was
 
 - Main topic (e.g. new minor release)
 - Upcoming events (https://backdropcms.org/news/events and iCal feed)
-- Showcase site (https://backdropcms.org/showcase)
+- Showcase site (https://backdropcms.org/admin/content/node?type=showcase&status=1&order=created&sort=desc)
 - New projects (https://backdropcms.org/admin/content/node/projects?status=1&title=&releases_enabled=1&type_1=All)
 - New mentions (https://backdropcms.org/news/mentions)
 - New blog posts (https://backdropcms.org/news)
